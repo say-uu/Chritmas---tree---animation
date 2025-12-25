@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Christmas Tree Animation</title>
+    <meta
+      name="description"
+      content="A festive Christmas tree animation with twinkling lights and snowfall."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas
+      id="scene"
+      aria-label="Animated Christmas tree with snowfall"
+      role="img"
+    ></canvas>
+
+    <audio id="bgAudio" src="music.mp3" preload="auto" loop></audio>
+
+    <button
+      id="musicToggle"
+      class="music-toggle"
+      aria-pressed="false"
+      title="Toggle Christmas music"
+    >
+      ▶ Play Music
+    </button>
+
+    <div class="greeting" aria-hidden="true">
+      <h1>Merry Christmas</h1>
+      <p>and a Happy New Year</p>
+    </div>
+
+    <noscript>
+      <div class="noscript">This animation needs JavaScript enabled.</div>
+    </noscript>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
